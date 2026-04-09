@@ -1,0 +1,35 @@
+{
+  "tableName": "clickstream",
+  "tableType": "REALTIME",
+  "segmentsConfig": {
+    "timeColumnName": "timestamp",
+    "timeType": "MILLISECONDS",
+    "replication": "1",
+    "retentionTimeUnit": "DAYS",
+    "retentionTimeValue": "7"
+  },
+  "tableIndexConfig": {
+    "loadMode": "MMAP",
+    "streamConfigs": {
+      "streamType": "kafka",
+      "stream.kafka.consumer.type": "lowlevel",
+      "stream.kafka.topic.name": "user-clickstream",
+      "stream.kafka.decoder.class.name": "org.apache.pinot.plugin.stream.kafka.KafkaJSONMessageDecoder",
+      "stream.kafka.consumer.factory.class.name": "org.apache.pinot.plugin.stream.kafka20.KafkaConsumerFactory",
+      "stream.kafka.broker.list": "kafka:29092",
+      "realtime.segment.flush.threshold.rows": "50000",
+      "realtime.segment.flush.threshold.time": "3600000",
+      "stream.kafka.consumer.prop.auto.offset.reset": "smallest"
+    },
+    "invertedIndexColumns": ["eventType", "country", "deviceType", "pageUrl"],
+    "rangeIndexColumns": ["timestamp"],
+    "bloomFilterColumns": ["userId", "sessionId"]
+  },
+  "tenants": {
+    "broker": "DefaultTenant",
+    "server": "DefaultTenant"
+  },
+  "metadata": {
+    "customConfigs": {}
+  }
+}

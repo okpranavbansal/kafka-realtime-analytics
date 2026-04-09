@@ -1,0 +1,25 @@
+{
+  "schemaName": "clickstream",
+  "dimensionFieldSpecs": [
+    { "name": "userId",      "dataType": "STRING" },
+    { "name": "sessionId",   "dataType": "STRING" },
+    { "name": "eventType",   "dataType": "STRING" },
+    { "name": "pageUrl",     "dataType": "STRING" },
+    { "name": "elementId",   "dataType": "STRING" },
+    { "name": "country",     "dataType": "STRING" },
+    { "name": "city",        "dataType": "STRING" },
+    { "name": "deviceType",  "dataType": "STRING" },
+    { "name": "referrer",    "dataType": "STRING" }
+  ],
+  "metricFieldSpecs": [
+    { "name": "eventCount", "dataType": "LONG", "defaultNullValue": 1 }
+  ],
+  "dateTimeFieldSpecs": [
+    {
+      "name": "timestamp",
+      "dataType": "LONG",
+      "format": "1:MILLISECONDS:EPOCH",
+      "granularity": "1:MILLISECONDS"
+    }
+  ]
+}
