@@ -147,3 +147,10 @@ kafka-realtime-analytics/
 For production, we use **Confluent Cloud** (managed Kafka on AWS) instead of self-hosted Kafka. The same `producer/app.py` works with Confluent by updating `bootstrap.servers` and SSL config.
 
 See [`infrastructure/`](infrastructure/) for the Terraform configs.
+
+## Author
+
+**Pranav Bansal** — AI Infrastructure & SRE Engineer
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/okpranavbansal)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/okpranavbansal)
