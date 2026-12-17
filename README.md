@@ -62,7 +62,7 @@ A user clicks a button on the web app. Within **2 seconds**, the click appears i
   "userId": "user-12345",
   "sessionId": "sess-abcde",
   "eventType": "click",
-  "pageUrl": "/products/ai-copilot",
+  "pageUrl": "/products/analytics",
   "elementId": "buy-now-btn",
   "timestamp": 1717200000000,
   "country": "IN",

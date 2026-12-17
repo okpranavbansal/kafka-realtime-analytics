@@ -26,7 +26,7 @@ CONFLUENT_API_SECRET = os.getenv("CONFLUENT_API_SECRET", "")
 
 # --- Sample data pools ---
 PAGES = [
-    "/", "/products/ai-copilot", "/pricing", "/demo", "/blog/ai-sales",
+    "/", "/products/analytics", "/pricing", "/demo", "/blog/ai-sales",
     "/features/account-intelligence", "/features/outreach", "/about", "/contact",
 ]
 EVENT_TYPES = ["page_view", "click", "scroll", "form_submit", "video_play", "purchase"]

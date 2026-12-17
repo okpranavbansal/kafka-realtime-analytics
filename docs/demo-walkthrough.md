@@ -16,7 +16,7 @@ By the end, you'll see live click events flowing from a Kafka producer → Apach
 ## Step 1: Start the Stack
 
 ```bash
-git clone https://github.com/acme-org/kafka-realtime-analytics.git
+git clone https://github.com/okpranavbansal/kafka-realtime-analytics.git
 cd kafka-realtime-analytics
 
 # Start all services (Kafka, Zookeeper, Pinot Controller, Pinot Server, Pinot Broker, Superset)
